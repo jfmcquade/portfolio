@@ -1,0 +1,67 @@
+---
+layout: default
+title: Contact
+---
+
+<h1>Contact</h1>
+<p class="contact-intro">No worries if not.</p>
+
+<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="ee198e43-939a-44b0-9dc1-390f65705f23" />
+  <input type="hidden" name="subject" value="New message from johnnymcqua.de" />
+  <input type="hidden" name="from_name" value="johnnymcqua.de" />
+  <input type="hidden" name="redirect" value="https://johnnymcqua.de/contact/thanks" />
+  <input type="checkbox" name="botcheck" class="contact-form__honeypot" tabindex="-1" autocomplete="off" />
+
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" autocomplete="name" required />
+
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" autocomplete="email" required />
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="6" required></textarea>
+
+  <button type="submit">Send</button>
+  <p class="contact-form__status" role="status" aria-live="polite"></p>
+</form>
+
+<p class="contact-form-sent" role="status" hidden>Thanks! I hope your email finds me well.</p>
+
+<script>
+  // Send in the background and show the result on this page.
+  // Without JavaScript, the form still posts normally and redirects to /contact/thanks.
+  const form = document.querySelector('.contact-form');
+  const button = form.querySelector('button');
+  const status = form.querySelector('.contact-form__status');
+  const intro = document.querySelector('.contact-intro');
+  const sent = document.querySelector('.contact-form-sent');
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    button.textContent = 'Sending…';
+    status.textContent = '';
+
+    const data = Object.fromEntries(new FormData(form));
+    delete data.redirect;
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data),
+      });
+      const result = await response.json();
+      if (!response.ok || result.success !== true) throw new Error(result.message);
+
+      intro.remove();
+      form.remove();
+      sent.hidden = false;
+    } catch {
+      status.textContent = 'Sorry, something went wrong. Please try again.';
+      button.disabled = false;
+      button.textContent = 'Send';
+    }
+  });
+</script>
