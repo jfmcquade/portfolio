@@ -9,13 +9,13 @@ title: "Cultural Highlights of 2026"
 An unfathomably detailed America in microcosm, and a rare celebration of fun and romance. A metamodern masterpiece.
 
 ## [The Wager by David Grann](https://www.davidgrann.com/book/the-wager/){:target="_blank" rel="noopener"}
-A jaw-dropping account of unimaginable hardship and human tenacity. The technical prose and nautical specificity smuggle an ecstatic experience of transhistorical empathy.
+A jaw-dropping account of unimaginable hardship and human tenacity. The technical prose and nautical specificity smuggle in an ecstatic experience of transhistorical empathy.
 
 ## [LEGO The Endurance](https://www.lego.com/en-gb/product/the-endurance-10335){:target="_blank" rel="noopener"}
 Another testament to nautical engineering and human perseverance, and a perfect boyfriend enrichment activity.
 
 ## [End Times Fascism by Naomi Klein and Astra Taylor](https://www.penguin.co.uk/books/480399/end-times-fascism-by-taylor-naomi-klein-astra/9780241816288){:target="_blank" rel="noopener"}
-A clear-eyed and excoriating account of the current moment (see also [Empire of AI by Karen Hao](https://www.penguin.co.uk/books/460331/empire-of-ai-by-hao-karen/9781802064650){:target="_blank" rel="noopener"})
+A clear-eyed and excoriating account of the current moment (see also [Empire of AI by Karen Hao](https://www.penguin.co.uk/books/460331/empire-of-ai-by-hao-karen/9781802064650){:target="_blank" rel="noopener"}).
 
 ## [Martyn – Music for Existing](https://martyn.bandcamp.com/album/music-for-existing){:target="_blank" rel="noopener"}
 A new kind of jazz?
