@@ -6,7 +6,6 @@ const TEMPLATE = `
       display: block;
       margin-top: 3rem;
       text-align: center;
-      font-size: 0.875rem;
     }
 
     .digits {
